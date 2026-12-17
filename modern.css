@@ -263,6 +263,17 @@ section h2 {
   margin: 0 0 12px 0;
 }
 
+.plain h3 {
+  margin: 20px 0 8px 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--mut);
+}
+
+.plain h2 + h3 {
+  margin-top: 0;
+}
+
 .plain .t {
   font-weight: 700;
 }
